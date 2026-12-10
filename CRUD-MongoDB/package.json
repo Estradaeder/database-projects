@@ -1,0 +1,1 @@
+{"name":"crud-mongodb","version":"1.0.0","private":true,"scripts":{"start":"node src/server.js"},"dependencies":{"express":"^5.1.0","mongodb":"^6.17.0"},"main":"src/server.js"}
